@@ -1,0 +1,12 @@
+package Ex5;
+
+public class ProductionEmployee extends Employee{
+    public ProductionEmployee(String fullName, double salary) {
+        super(fullName, salary);
+    }
+
+    @Override
+    public double calculateSalary(){
+        return super.calculateSalary() + 600;
+    }
+}
